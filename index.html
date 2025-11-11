@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Caio Antunes — Portfólio</title>
+  <meta name="description" content="Portfólio de Caio Antunes Oliveira — COTEMIG" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- partículas (fica atrás) -->
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <!-- glows decorativos -->
+  <div class="glow glow-l"></div>
+  <div class="glow glow-r"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#inicio">
+        <span class="avatar">C</span>
+        <span class="brand-name">Caio Antunes</span>
+      </a>
+
+      <nav class="desktop">
+        <a href="#inicio" class="nav-link">Início</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#habilidades" class="nav-link">Habilidades</a>
+        <a href="#projetos" class="nav-link">Projetos</a>
+        <a href="#contato" class="nav-link">Contato</a>
+        <button id="themeToggle" class="chip" aria-label="Alternar tema">Tema</button>
+      </nav>
+
+      <button id="burger" class="burger" aria-label="Abrir menu">☰</button>
+    </div>
+
+    <!-- SHEET: menu mobile -->
+    <div id="menuSheet" class="sheet" aria-hidden="true">
+      <div class="sheet-body">
+        <button class="close chip" id="sheetClose" aria-label="Fechar">✕</button>
+        <a class="sheet-link" href="#inicio">Início</a>
+        <a class="sheet-link" href="#sobre">Sobre</a>
+        <a class="sheet-link" href="#habilidades">Habilidades</a>
+        <a class="sheet-link" href="#projetos">Projetos</a>
+        <a class="sheet-link" href="#contato">Contato</a>
+        <button class="sheet-link" id="themeToggleM">Tema (claro/escuro)</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="kicker">COTEMIG • 16 anos • Contagem</span>
+          <h1 class="display">
+            Oi, me chamo <span class="highlight">Caio Antunes</span>.
+          </h1>
+          <p class="lead">
+            Minimal + neon. Estudante do Ensino Médio Técnico em TI. Curto aprender, testar ideias e evoluir construindo coisas reais.
+          </p>
+          <div class="badges">
+            <span class="chip">Inglês: Intermediário</span>
+            <span class="chip">Interesse: Programação • Banco de dados</span>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#projetos">Ver projetos</a>
+            <a class="btn btn-ghost" href="mailto:ocaioantunes@gmail.com">E-mail</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/caio-antunes-oliveira-376423347/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn btn-ghost" href="https://www.instagram.com/22.caioox/" target="_blank" rel="noopener">Instagram</a>
+            <a class="btn btn-accent" href="https://wa.me/553191345597" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+
+        <figure class="hero-card tilt float">
+          <!-- use /img/caio.jpg -->
+          <img src="img/caio.jpg" alt="Foto de Caio Antunes" />
+          <figcaption>Disponível para oportunidades</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section reveal">
+      <div class="container">
+        <h2 class="section-title">// Sobre mim</h2>
+        <div class="about-grid">
+          <div class="about-card">
+            <p>
+              Desde pequeno, sempre tive grande interesse por computadores e tudo que envolve tecnologia. Gosto de entender como as coisas funcionam e aprender ferramentas que resolvem problemas do dia a dia.
+            </p>
+            <p>
+              Sou proativo, curto tomar iniciativa e buscar soluções criativas. Gosto de ambientes positivos e colaborar em equipe.
+            </p>
+          </div>
+          <ul class="about-list">
+            <li>Estudante • COTEMIG (EM Técnico)</li>
+            <li>Foco atual: <b>MySQL</b>, <b>HTML</b>, <b>CSS</b> e base em <b>C#</b></li>
+            <li>Estilo: minimal + neon roxo</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="section reveal">
+      <div class="container">
+        <h2 class="section-title">// Habilidades</h2>
+        <p class="section-lead">Percursos de estudo e nível atual.</p>
+
+        <div class="skills-grid">
+          <article class="skill-card tilt" data-percent="40" data-label="C#">
+            <canvas width="160" height="160" class="ring"></canvas>
+            <div class="skill-label">C# <span class="muted">(básico)</span></div>
+          </article>
+
+          <article class="skill-card tilt" data-percent="60" data-label="MySQL">
+            <canvas width="160" height="160" class="ring"></canvas>
+            <div class="skill-label">MySQL <span class="muted">(intermediário)</span></div>
+          </article>
+
+          <article class="skill-card tilt" data-percent="45" data-label="HTML">
+            <canvas width="160" height="160" class="ring"></canvas>
+            <div class="skill-label">HTML <span class="muted">(básico)</span></div>
+          </article>
+
+          <article class="skill-card tilt" data-percent="45" data-label="CSS">
+            <canvas width="160" height="160" class="ring"></canvas>
+            <div class="skill-label">CSS <span class="muted">(básico)</span></div>
+          </article>
+        </div>
+
+        <div class="bars">
+          <div class="bar-item"><span>MySQL</span><div class="bar"><i style="--p:60%"></i></div></div>
+          <div class="bar-item"><span>HTML</span><div class="bar"><i style="--p:45%"></i></div></div>
+          <div class="bar-item"><span>CSS</span><div class="bar"><i style="--p:45%"></i></div></div>
+          <div class="bar-item"><span>C#</span><div class="bar"><i style="--p:40%"></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="section reveal">
+      <div class="container">
+        <h2 class="section-title">// Projetos</h2>
+        <p class="section-lead">Sem projetos por enquanto — próximos em breve.</p>
+
+        <div class="projects-grid">
+          <article class="project tilt">
+            <div class="content">
+              <h3>Portfólio • v1</h3>
+              <p>Projeto atual com efeitos JS e tema persistente.</p>
+              <div class="tags"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JS</span></div>
+            </div>
+            <div class="actions">
+              <a class="btn btn-ghost" href="#" data-open-modal="1">Detalhes</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section reveal">
+      <div class="container">
+        <h2 class="section-title">// Contato</h2>
+        <p class="section-lead">Formulário com máscaras e validação.</p>
+
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" placeholder="Seu nome" minlength="2" required />
+            <span class="error">Digite ao menos 2 caracteres.</span>
+          </div>
+
+          <div class="field">
+            <label for="telefone">WhatsApp</label>
+            <input id="telefone" name="telefone" type="tel" placeholder="(31) 99999-9999" required />
+            <span class="error">Telefone inválido.</span>
+          </div>
+
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" placeholder="voce@exemplo.com" required />
+            <span class="error">Informe um e-mail válido.</span>
+          </div>
+
+          <div class="field">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Como posso ajudar?" minlength="10" required></textarea>
+            <small class="muted"><span id="count">0</span>/300</small>
+            <span class="error">Escreva pelo menos 10 caracteres.</span>
+          </div>
+
+          <div class="cta-row">
+            <button class="btn btn-primary" type="submit">Enviar</button>
+            <span class="chip">ou fale comigo no <a href="mailto:ocaioantunes@gmail.com">E-mail</a></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container foot">
+      <small>© <span id="year">2025</span> Caio Antunes — Portfólio</small>
+      <div class="social">
+        <a class="chip" href="https://github.com/oCaioAntunes" target="_blank" rel="noopener">GitHub</a>
+        <a class="chip" href="mailto:ocaioantunes@gmail.com">E-mail</a>
+        <a class="chip" href="https://www.linkedin.com/in/caio-antunes-oliveira-376423347/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="chip" href="https://www.instagram.com/22.caioox/" target="_blank" rel="noopener">Instagram</a>
+        <a class="chip" href="https://wa.me/553191345597" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <header class="modal-header">
+        <button class="close" id="modalClose" aria-label="Fechar">Fechar ✕</button>
+      </header>
+      <h3 id="modalTitle">Portfólio • v1</h3>
+      <p id="modalBody">Primeira versão do site pessoal com layout minimal + neon roxo e tema persistente.</p>
+    </div>
+  </div>
+
+  <script src="scripts.js" defer></script>
+</body>
+</html>
